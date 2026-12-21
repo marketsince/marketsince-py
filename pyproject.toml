@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marketsince"
+version = "0.1.0"
+description = "Zero-dependency Python client for the MarketSince MCP API (US economic history, SEC filings, historical NYSE stocks, CFPB credit cards) and CC BY 4.0 open research datasets."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+  {name = "MarketSince (San Pratobornum LLC)", email = "help@marketsince.com"},
+]
+keywords = [
+  "economics",
+  "finance",
+  "historical-data",
+  "mcp",
+  "inflation",
+  "sec-edgar",
+  "federal-reserve",
+  "treasury",
+  "credit-cards",
+  "marketsince",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pandas = ["pandas>=1.5"]
+dev = ["pytest>=7.0", "build>=1.0", "twine>=5.0"]
+
+[project.scripts]
+marketsince = "marketsince.cli:main"
+
+[project.urls]
+Homepage = "https://marketsince.com/"
+Documentation = "https://marketsince.com/api/"
+"Open Datasets" = "https://marketsince.com/open-datasets/"
+Repository = "https://github.com/marketsince/marketsince-py"
+Issues = "https://github.com/marketsince/marketsince-py/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["marketsince*"]
