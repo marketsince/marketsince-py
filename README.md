@@ -6,6 +6,8 @@ Zero-dependency Python client and CLI for **[MarketSince](https://marketsince.co
 - **Free MCP Server (Streamable HTTP):** `https://marketsince.com/mcp` (read-only, no API key required, 120 req/hr per IP)
 - **Open Research Datasets (`CC BY 4.0`):** https://marketsince.com/open-datasets/
 - **API & Terms:** https://marketsince.com/api/ · https://marketsince.com/terms/
+- **Glama MCP Directory:** [Browse tools & test online in MCP Inspector on Glama](https://glama.ai/mcp/connectors/com.marketsince/marketsince)
+- **Flagship Live Data Hubs:** [Inflation Calculator (1774–2026)](https://marketsince.com/inflation/) · [US Tariff Rates (1891–2025)](https://marketsince.com/us-tariff-rates/) · [30Y Mortgage Rates (1948–2026)](https://marketsince.com/mortgage-rates/) · [Gold (1792–2026)](https://marketsince.com/gold/) · [Fed Funds](https://marketsince.com/fed-funds-rate/) · [10Y Treasury](https://marketsince.com/10-year-treasury-yield/) · [National Debt (1790–2026)](https://marketsince.com/national-debt/) · [Affordability Index](https://marketsince.com/affordability-index/)
 
 ---
 
